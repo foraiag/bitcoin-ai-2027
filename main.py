@@ -2,10 +2,7 @@
 
 import os
 
-LINE = (
-    "By Dec 31, 2027, AI agents will move more BTC than humans "
-    "do by hand — and Bitcoin will close the year above $90,000."
-)
+LINE = "Bitcoin ends 2027 above $150,000 — not because humans bought the dip, but because AI agents never sleep, never panic, and never sell on a Sunday."
 MAX_CHARS = 200
 
 
